@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
       ),
       body: const Center(
         child: Text(
-          'Hallo Nama Saya Fandri Albara',
+          'Hallo Nama Saya Fandrigit',
           textAlign: TextAlign.center,
         )
       )
